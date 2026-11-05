@@ -1,5 +1,3 @@
-## Client time vs real time
-
 When using **synchronous mode** in CARLA, it is **essential to run the simulator with a fixed time-step**.  
 Otherwise, the physics engine will try to "catch up" for the time the client spent idle, leading to **unrealistic or inconsistent physics**.
 
