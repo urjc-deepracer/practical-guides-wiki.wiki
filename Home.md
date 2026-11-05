@@ -10,3 +10,5 @@ Hello! This repository is a collection of practical guides, tutorials, and targe
 
 ## Links
 
+[Carla Client Time vs Real Time](https://github.com/urjc-deepracer/practical-guides-wiki/wiki/Carla-client-time-vs-real-time)
+
